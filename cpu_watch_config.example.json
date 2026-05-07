@@ -1,0 +1,12 @@
+{
+  "cpu_threshold_percent": 90,
+  "alert_window_seconds": 300,
+  "poll_interval_seconds": 15,
+  "sample_seconds": 1.0,
+  "ntfy_topic": "replace-with-your-private-topic",
+  "ntfy_server": "https://ntfy.sh",
+  "notification_title": "CPU Watch",
+  "host_label": "Office-PC",
+  "state_file": "cpu_watch_state.json",
+  "send_recovery": true
+}
